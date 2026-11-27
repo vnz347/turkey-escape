@@ -1,5 +1,0 @@
-{
-  "name": "gobble-shots",
-  "type": "module",
-  "dependencies": { "playwright-core": "^1.55.0" }
-}
