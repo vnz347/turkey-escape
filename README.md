@@ -1,8 +1,8 @@
 # Gobble Run — The Great Turkey Escape
 
-[![make.fun](https://make.fun/bounty/turkey-run-game-01/badge.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://make.fun/bounty/turkey-run-game-01/badge2.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://make.fun/bounty/turkey-run-game-01/badge3.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/vnz347/turkey-escape/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/vnz347/turkey-escape/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 An original 2D canvas turkey escape game for the
 [make.fun turkey-run-game-01 bounty](https://make.fun/bounty/turkey-run-game-01).
